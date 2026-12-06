@@ -1,0 +1,9 @@
+# Dependencias del módulo multiescala y de los scripts.
+# Probado con numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2 (véase README).
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+# Solo para extraer bloques desde audio con el módulo base original (no incluido):
+# librosa>=0.10
+# Solo para correr las pruebas:
+pytest>=7
